@@ -1,6 +1,5 @@
 # Hi, I’m Dileep Kumar Reddy Kolli
 
-I’m studying Cybersecurity and Data Science at ESAIP in Angers, France. I build small security labs to test how cryptographic protocols behave in working applications.
 
 ## Featured project · [QuantumShield](https://github.com/dileep769/dileep)
 
